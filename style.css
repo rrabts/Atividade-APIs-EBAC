@@ -1,0 +1,73 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    background: linear-gradient(rgb(103, 15, 15), #000000, #000000);
+    color: rgb(0, 0, 0);
+    padding: 0;
+
+}
+header {
+    background: linear-gradient(to bottom, rgb(160, 15, 15) rgb(103, 15, 15), rgb(103, 15, 15));
+    color: rgb(255, 255, 255);
+    padding: 40px;
+    text-align: center;
+    margin: 0;
+    text-shadow: #000000 2px 2px 3px;
+    
+}
+#formulario {
+    margin: 20px 730px 20px 730px;
+    padding: 20px 10px 20px 10px;
+    border: 2px solid rgb(103, 15, 15);
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    text-align: justify;
+}
+button {
+  font-size: 16px;
+  margin: 10px 880px 40px 880px;
+  padding: 1em 3.3em;
+  cursor: pointer;
+  transform: perspective(200px) rotateX(15deg);
+  color: white;
+  font-weight: 900;
+  border: none;
+  border-radius: 5px;
+  background: linear-gradient(
+    0deg,
+    rgb(104, 15, 15) 0%,
+    rgb(134, 12, 12) 100%
+  );
+  box-shadow: rgba(104, 6, 6, 0.692) 0px 40px 29px 0px;
+  will-change: transform;
+  transition: all 0.3s;
+  border-bottom: 2px solid rgb(92, 12, 12);
+}
+
+button:hover {
+  transform: perspective(180px) rotateX(30deg) translateY(2px);
+}
+
+button:active {
+  transform: perspective(170px) rotateX(36deg) translateY(5px);
+}
+button:focus {
+  outline: none;
+}
+footer {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    text-align: center;
+    padding: 148px 0px 40px 0px;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    margin-top: 40px;   
+}
+a {
+    color:  rgb(104, 15, 15);
+    text-decoration: none;
+    font-size: 20px;
+    text-shadow:  rgb(255, 255, 255) 1px 1px 2px;
+}
